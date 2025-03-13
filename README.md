@@ -20,6 +20,6 @@ Features are PCA-transformed (V1–V28) + Time and Amount.
 
 - [x] Data loading and exploration
 - [x] Preprocessing and feature scaling (StandardScaler on Amount and Time)
-- [ ] Handle class imbalance (SMOTE / NearMiss)
+- [x] Handle class imbalance (SMOTE oversampling + NearMiss undersampling)
 - [ ] Model training
 - [ ] Evaluation and metrics
